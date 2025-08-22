@@ -1,0 +1,21 @@
+# Core de WordPress
+wp-admin/
+wp-includes/
+
+# Sensibles / temporales
+wp-config.php
+.env
+*.log
+.DS_Store
+
+# Cachés
+wp-content/cache/
+wp-content/upgrade/
+
+# Temas: ignora todos menos el child
+wp-content/themes/*
+!wp-content/themes/cozycorner-child/
+
+# Plugins: ignora todos salvo los custom que terminen en -custom
+wp-content/plugins/*
+!wp-content/plugins/*-custom*/
